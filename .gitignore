@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+.env.*
+!.env.example
+*.log
+*.db
+*.sqlite*
+*.xlsx
+whatsapp_session/
+automation_status.json
+.DS_Store
+Thumbs.db
+*.pdbqt
+*.sdf
